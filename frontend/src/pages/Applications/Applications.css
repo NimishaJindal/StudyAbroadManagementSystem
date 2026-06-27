@@ -1,0 +1,224 @@
+.applications-layout {
+  display: flex;
+
+  min-height: 100vh;
+
+  background: #f4f6f9;
+}
+
+/* MAIN */
+
+.applications-main {
+  flex: 1;
+
+  padding: 30px;
+}
+
+/* HEADER */
+
+.applications-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 30px;
+}
+
+.applications-header h1 {
+  font-size: 34px;
+
+  margin-bottom: 8px;
+}
+
+.applications-header p {
+  color: gray;
+}
+
+/* PROFILE */
+
+.profile-box {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+}
+
+.profile-avatar {
+  width: 55px;
+
+  height: 55px;
+
+  border-radius: 50%;
+
+  background: #5f8d6b;
+
+  color: white;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 20px;
+
+  font-weight: 700;
+
+  flex-shrink: 0;
+}
+/* GRID */
+
+.admission-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(320px, 1fr)
+    );
+
+  gap: 24px;
+}
+
+/* CARD */
+
+.admission-card {
+  background: white;
+
+  padding: 24px;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 4px 12px
+    rgba(0,0,0,0.05);
+
+  transition: 0.3s;
+}
+
+.admission-card:hover {
+  transform: translateY(-4px);
+}
+
+/* CARD TOP */
+
+.card-top {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+.university-icon {
+  width: 60px;
+
+  height: 60px;
+
+  border-radius: 16px;
+
+  background: #dff4e5;
+
+  color: #5f8d6b;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 26px;
+}
+
+.open-badge {
+  background: #e7f7ec;
+
+  color: green;
+
+  padding: 8px 14px;
+
+  border-radius: 30px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+/* TEXT */
+
+.admission-card h2 {
+  font-size: 24px;
+
+  margin-bottom: 8px;
+}
+
+.admission-card h3 {
+  color: #666;
+
+  font-size: 18px;
+
+  margin-bottom: 22px;
+}
+
+/* INFO */
+
+.info-row {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 14px;
+
+  color: #555;
+}
+
+/* BUTTON */
+
+.admission-card button {
+  width: 100%;
+
+  margin-top: 18px;
+
+  padding: 14px;
+
+  border: none;
+
+  background: #5f8d6b;
+
+  color: white;
+
+  border-radius: 12px;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.admission-card button:hover {
+  background: #4d7357;
+}
+
+/* EMPTY */
+
+.no-data {
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 16px;
+
+  text-align: center;
+
+  color: gray;
+
+  font-size: 18px;
+}

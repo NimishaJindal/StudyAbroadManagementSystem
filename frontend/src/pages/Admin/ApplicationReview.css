@@ -1,0 +1,187 @@
+.review-page{
+  display:flex;
+
+  min-height:100vh;
+
+  background:#f4f6f9;
+}
+
+/* MAIN */
+
+.review-main{
+  flex:1;
+
+  padding:30px;
+
+  margin-left:250px;
+
+  width:calc(100% - 250px);
+}
+
+/* TOPBAR */
+
+.topbar{
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  margin-bottom:30px;
+}
+
+.topbar h1{
+  font-size:34px;
+
+  margin-bottom:8px;
+}
+
+.topbar p{
+  color:gray;
+}
+
+/* PROFILE */
+
+.admin-profile{
+  display:flex;
+
+  align-items:center;
+
+  gap:12px;
+}
+
+.profile-avatar {
+  width: 55px;
+
+  height: 55px;
+
+  border-radius: 50%;
+
+  background: #5f8d6b;
+
+  color: white;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 20px;
+
+  font-weight: 700;
+
+  flex-shrink: 0;
+}
+/* GRID */
+
+.review-grid{
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(320px,1fr));
+
+  gap:24px;
+}
+
+/* CARD */
+
+.review-card{
+  background:white;
+
+  padding:24px;
+
+  border-radius:20px;
+
+  box-shadow:
+  0 4px 12px
+  rgba(0,0,0,0.05);
+}
+
+.review-card h2{
+  font-size:28px;
+
+  margin-bottom:10px;
+}
+
+.review-card h3{
+  color:#333;
+
+  margin-bottom:10px;
+}
+
+.review-card p{
+  color:#666;
+
+  margin-bottom:20px;
+}
+
+/* STATUS */
+
+.status-box{
+  margin-bottom:20px;
+
+  font-weight:600;
+}
+
+/* BUTTONS */
+
+.btn-group{
+  display:flex;
+
+  gap:15px;
+}
+
+.accept-btn,
+.reject-btn{
+  flex:1;
+
+  padding:14px;
+
+  border:none;
+
+  border-radius:12px;
+
+  color:white;
+
+  cursor:pointer;
+
+  font-size:15px;
+}
+
+.accept-btn{
+  background:#5f8d6b;
+}
+
+.reject-btn{
+  background:#d9534f;
+}
+
+.accept-btn:disabled,
+.reject-btn:disabled{
+  opacity:0.6;
+
+  cursor:not-allowed;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width:768px){
+
+  .review-main{
+
+    margin-left:0;
+
+    width:100%;
+  }
+
+  .topbar{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:18px;
+  }
+
+}

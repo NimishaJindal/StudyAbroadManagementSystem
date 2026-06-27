@@ -1,0 +1,189 @@
+.admin-dashboard {
+  display: flex;
+
+  min-height: 100vh;
+
+  background: #f4f6f9;
+}
+
+/* MAIN */
+
+.admin-main {
+  flex: 1;
+
+  margin-left: 250px;
+
+  padding: 30px;
+}
+
+/* TOPBAR */
+
+.admin-topbar {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 35px;
+}
+
+.admin-topbar h1 {
+  font-size: 34px;
+
+  margin-bottom: 8px;
+}
+
+.admin-topbar p {
+  color: gray;
+
+  font-size: 16px;
+}
+
+/* PROFILE */
+
+.admin-profile {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+}
+
+.profile-avatar {
+  width: 55px;
+
+  height: 55px;
+
+  border-radius: 50%;
+
+  background: #5f8d6b;
+
+  color: white;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 20px;
+
+  font-weight: 700;
+
+  flex-shrink: 0;
+}
+
+.admin-profile h4 {
+  font-size: 18px;
+}
+
+.admin-profile p {
+  color: gray;
+
+  font-size: 14px;
+}
+
+/* CARDS */
+
+.admin-cards {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 24px;
+}
+
+.admin-card {
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 22px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.admin-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-icon {
+  width: 70px;
+
+  height: 70px;
+
+  border-radius: 18px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 30px;
+
+  margin-bottom: 20px;
+}
+
+.university {
+  background: #dff4e5;
+
+  color: #5f8d6b;
+}
+
+.program {
+  background: #e8ebff;
+
+  color: #4a6cf7;
+}
+
+.admissions {
+  background: #fff3d6;
+
+  color: #ff9800;
+}
+
+.admin-card h2 {
+  margin-bottom: 10px;
+
+  font-size: 20px;
+}
+
+.admin-card p {
+  color: gray;
+
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1200px) {
+
+  .admin-cards {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .admin-main {
+    margin-left: 250px;
+
+    padding: 20px;
+  }
+
+  .admin-topbar {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 20px;
+  }
+
+}

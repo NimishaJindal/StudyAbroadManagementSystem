@@ -1,0 +1,271 @@
+.accepted-page {
+  display: flex;
+
+  min-height: 100vh;
+
+  background: #f4f6f9;
+}
+
+/* MAIN */
+
+.accepted-main {
+  flex: 1;
+
+  padding: 30px;
+
+  margin-left: 250px;
+
+  width: calc(100% - 250px);
+}
+
+/* TOPBAR */
+
+.accepted-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 30px;
+}
+
+.accepted-header h1 {
+  font-size: 34px;
+
+  margin-bottom: 8px;
+}
+
+.accepted-header p {
+  color: gray;
+}
+
+/* PROFILE */
+
+.profile-avatar {
+  width: 55px;
+
+  height: 55px;
+
+  border-radius: 50%;
+
+  background: #5f8d6b;
+
+  color: white;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 20px;
+
+  font-weight: 700;
+
+  flex-shrink: 0;
+}
+
+.admin-profile img {
+  width: 55px;
+
+  height: 55px;
+
+  border-radius: 50%;
+}
+
+.admin-profile h4 {
+  font-size: 18px;
+}
+
+.admin-profile p {
+  color: gray;
+
+  font-size: 14px;
+}
+
+/* GRID */
+
+.accepted-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(320px, 1fr)
+    );
+
+  gap: 24px;
+}
+
+/* CARD */
+
+.accepted-card {
+  background: white;
+
+  padding: 24px;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 4px 12px
+    rgba(0,0,0,0.05);
+
+  transition: 0.3s;
+
+  border-left:
+    6px solid #5f8d6b;
+}
+
+.accepted-card:hover {
+  transform: translateY(-4px);
+}
+
+/* CARD TOP */
+
+.accepted-top {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+.accepted-icon {
+  width: 60px;
+
+  height: 60px;
+
+  border-radius: 16px;
+
+  background: #dff4e5;
+
+  color: #5f8d6b;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 26px;
+}
+
+.accepted-badge {
+  background: #e7f7ec;
+
+  color: green;
+
+  padding: 8px 14px;
+
+  border-radius: 30px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+}
+
+/* TEXT */
+
+.accepted-card h2 {
+  font-size: 28px;
+
+  margin-bottom: 10px;
+}
+
+.accepted-card h3 {
+  color: #333;
+
+  font-size: 20px;
+
+  margin-bottom: 20px;
+}
+
+/* STUDENT INFO */
+
+.student-box {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  background: #f7f9fb;
+
+  padding: 18px;
+
+  border-radius: 16px;
+}
+
+.student-box svg {
+  font-size: 28px;
+
+  color: #5f8d6b;
+}
+
+.student-box h4 {
+  font-size: 18px;
+
+  margin-bottom: 4px;
+}
+
+.student-box p {
+  color: #666;
+
+  font-size: 14px;
+}
+
+/* NO DATA */
+
+.no-data {
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 18px;
+
+  text-align: center;
+
+  color: gray;
+
+  font-size: 18px;
+
+  box-shadow:
+    0 4px 12px
+    rgba(0,0,0,0.05);
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+  .accepted-main {
+
+    margin-left: 0;
+
+    width: 100%;
+  }
+
+  .accepted-header {
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 18px;
+  }
+
+  .accepted-grid {
+
+    grid-template-columns: 1fr;
+  }
+
+}

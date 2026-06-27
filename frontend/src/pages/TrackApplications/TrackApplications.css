@@ -1,0 +1,252 @@
+.track-layout{
+  display:flex;
+  min-height:100vh;
+  background:#f4f6f9;
+}
+
+.track-main{
+  flex:1;
+  padding:30px;
+}
+
+/* HEADER */
+
+.track-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:35px;
+}
+
+.track-header h1{
+  font-size:40px;
+  margin-bottom:8px;
+}
+
+.track-header p{
+  color:#666;
+  font-size:17px;
+}
+
+/* PROFILE */
+
+.profile-box{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.profile-avatar{
+  width:60px;
+
+  height:60px;
+
+  border-radius:50%;
+
+  background:#5f8d6b;
+
+  color:white;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  font-size:22px;
+
+  font-weight:700;
+}
+
+.profile-box h4{
+  font-size:20px;
+}
+
+.profile-box p{
+  color:gray;
+  font-size:14px;
+}
+
+/* GRID */
+
+.track-grid{
+  display:grid;
+  grid-template-columns:
+  repeat(auto-fit,minmax(360px,1fr));
+  gap:22px;
+}
+
+/* CARD */
+
+.track-card{
+  background:white;
+  border-radius:22px;
+  padding:22px;
+  box-shadow:
+  0 4px 12px rgba(0,0,0,0.05);
+  transition:0.3s;
+}
+
+.track-card:hover{
+  transform:translateY(-5px);
+}
+
+/* LEFT BORDER COLORS */
+
+.track-card.Accepted{
+  border-left:
+  7px solid #5f8d6b;
+}
+
+.track-card.Pending{
+  border-left:
+  7px solid #e0b84f;
+}
+
+.track-card.Rejected{
+  border-left:
+  7px solid #d9534f;
+}
+
+/* TOP */
+
+.track-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:22px;
+}
+
+/* ICON */
+
+.university-icon{
+  width:65px;
+  height:65px;
+  border-radius:18px;
+  background:#dff4e5;
+  color:#5f8d6b;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:28px;
+}
+
+/* STATUS */
+
+.status-badge{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:10px 18px;
+  border-radius:30px;
+  font-weight:600;
+  font-size:14px;
+}
+
+.status-badge.Pending{
+  background:#fff3cd;
+  color:#856404;
+}
+
+.status-badge.Accepted{
+  background:#d4edda;
+  color:#155724;
+}
+
+.status-badge.Rejected{
+  background:#f8d7da;
+  color:#721c24;
+}
+
+/* CONTENT */
+
+.track-content h2{
+  font-size:26px;
+  margin-bottom:8px;
+}
+
+.track-content h3{
+  font-size:18px;
+  color:#666;
+  margin-bottom:18px;
+}
+
+/* OFFER */
+
+.offer-section{
+  margin-top:18px;
+}
+
+.offer-status{
+  margin-bottom:14px;
+  font-size:15px;
+}
+
+/* BUTTONS */
+
+.offer-buttons{
+  display:flex;
+  gap:12px;
+}
+
+.accept-btn,
+.reject-btn{
+  flex:1;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  color:white;
+  font-size:14px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.accept-btn{
+  background:#5f8d6b;
+}
+
+.accept-btn:hover{
+  background:#4d7357;
+}
+
+.reject-btn{
+  background:#d9534f;
+}
+
+.reject-btn:hover{
+  background:#c9302c;
+}
+
+.accept-btn:disabled,
+.reject-btn:disabled{
+  opacity:0.6;
+  cursor:not-allowed;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width:768px){
+
+  .track-main{
+    padding:20px;
+  }
+
+  .track-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:20px;
+  }
+
+  .track-header h1{
+    font-size:32px;
+  }
+
+  .track-grid{
+    grid-template-columns:1fr;
+  }
+
+  .offer-buttons{
+    flex-direction:column;
+  }
+
+}

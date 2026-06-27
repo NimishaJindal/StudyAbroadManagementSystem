@@ -1,0 +1,129 @@
+.sidebar {
+  width: 220px;
+
+  background: linear-gradient(
+    180deg,
+    #355c41,
+    #5f8d6b
+  );
+
+  color: white;
+
+  padding: 30px 18px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  height: 100vh;
+
+  position: sticky;
+
+  top: 0;
+
+  flex-shrink: 0;
+}
+
+.sidebar-logo {
+  font-size: 22px;
+
+  font-weight: bold;
+
+  color: white;
+
+  margin-bottom: 50px;
+}
+
+.menu {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 14px;
+
+  flex: 1;
+
+  overflow-y: auto;
+}
+
+.menu-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 14px 16px;
+
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+  font-size: 15px;
+}
+
+.menu-item:hover {
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.08
+  );
+}
+
+.active {
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.16
+  );
+}
+
+.logout {
+  margin-top: auto;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 14px 16px;
+
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  color: #ffe5e5;
+
+  font-size: 15px;
+}
+
+.logout:hover {
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.08
+  );
+}
+
+/* SCROLLBAR */
+
+.menu::-webkit-scrollbar {
+  width: 4px;
+}
+
+.menu::-webkit-scrollbar-thumb {
+  background: rgba(
+    255,
+    255,
+    255,
+    0.25
+  );
+
+  border-radius: 10px;
+}
